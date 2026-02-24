@@ -1,0 +1,4 @@
+# CWE-CVE Tool - Dependencias
+# El núcleo usa solo bibliotecas estándar de Python.
+# Para desarrollo opcional:
+# requests>=2.28.0  # Alternativa a urllib para CVE (opcional)
